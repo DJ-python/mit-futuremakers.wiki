@@ -7,3 +7,6 @@ In Dr. Kong's leadership seminar, I learned a lot about myself, or really recogn
 7/8/21:
 i. In supervised learning, the training data includes labels, then the model learns from feedback, and thereby predicts outcomes. However, in unsupervised learning, the training data doesn't include labels and thus there is no feedback, meaning these models learn from patterns. 
 ii. Scikit Learn is focused on Machine Learning, or data modelling. It does not focus on the loading, handling, manipulating, and visualising of data. Thus, it is common practice to use the other libraries, which are built specifically to visualize and analyze data. 
+
+7/9/21:
+One real-world problem is the risk of school shootings. For greater security in a school building, CNNs can be used to recognize and store faces of students, admin, etc. who are authorized to be there. I think CNNs would work for this because they are effective in recognizing faces, and they would heighten security measures without causing considerable stress to students. A dataset that would work for this is http://live.ece.utexas.edu/research/texas3dfr/. This is 1149 pairs of facial color and range images of 105 adult human subjects, and can thus be used to train a neural network to recognize faces.  
