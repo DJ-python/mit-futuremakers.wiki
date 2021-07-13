@@ -10,3 +10,7 @@ ii. Scikit Learn is focused on Machine Learning, or data modelling. It does not 
 
 7/9/21:
 One real-world problem is the risk of school shootings. For greater security in a school building, CNNs can be used to recognize and store faces of students, admin, etc. who are authorized to be there. I think CNNs would work for this because they are effective in recognizing faces, and they would heighten security measures without causing considerable stress to students. A dataset that would work for this is http://live.ece.utexas.edu/research/texas3dfr/. This is 1149 pairs of facial color and range images of 105 adult human subjects, and can thus be used to train a neural network to recognize faces.  
+
+7/12/21:
+1. A tensor is the mathematical representation of a physical entity that may be characterized by magnitude and multiple directions. They are used as data structures for neural networks.
+2. Tensorflow is constantly evolving, and I ran into issues through following these examples as they were outdated and required readjustments. However, overall these models are understandable in implementation.
