@@ -16,6 +16,7 @@ One real-world problem is the risk of school shootings. For greater security in 
 2. Tensorflow is constantly evolving, and I ran into issues through following these examples as they were outdated and required readjustments. However, overall these models are understandable in implementation.
 
 7/13/21:
+I reviewed the common components of neural networks, and how they work with different ML functions and algorithm. Then, with the Kaggle Notebook, I examined these concepts (Neuron, Weights, Bias, Functions, Sigmoid, Softmax, Input vs Output) hands-on.
 
 7/14/21:
 This project was a CNN using MNIST data. The extended MNIST dataset was in a complex format, but I managed to find the full dataset in another Kaggle notebook, so I used that data, which was the same but in CSV. In this model, I preprocessed the data, split it into training and test sets, and then set up the CNN. First, I implemented the convolution layer to create multiple feature maps, with 8 5x5 kernels, and added same padding to preserve as much information about original input volume as possible. Then, I used the ReLU activation function to break up linearity and introduce nonlinearity. Then I coded a max pooling layer to reduce the amount of parameters and computation in the network, and added a dropout layer so neurons in the previous layer had a 0.25 chance of dropping out during training, helping to reduce chances of overfitting. From there, I added another convolution layer, max pooling layer, dropout layer, then a flattening layer, and then two dense layers with a dropout layer in between them. The loss function was categorical cross-entropy, as it was classifying the digits and they were either the right one (a number 1-10) or not, and the optimizer was an Adam optimizer. With a batch size of 250 and 10 epochs, the model was fit and eventually reached a high accuracy. 
@@ -34,3 +35,16 @@ I thought this tutorial was really straightforward, and I thoroughly understood 
 
 7/20/21:
 1. Using the Rectified Linear Activation function has many advantages. First, it is computationally simple, and doesn't require complex mathematical functions. Second, this function is able to output a true zero value, which is called a sparse representation, and this property is desirable because it accelerates learning and simplifies the model. Third, this function is mostly linear, making it generally easier to optimize. Generally, this function is faster, simpler, and just easier to efficiently compute with than tanh and sigmoid. In usage, negative numbers are set to zero and positive numbers remain as is, so for example inputting -10 into the function would return 0, whereas inputting 2000 would return 2000.
+
+7/21/21:
+I used the facial dataset, and followed through with the Kaggle notebook. This reached a decent accuracy.
+
+7/22/21:
+These were a few image classification tutorials, and went over data preprocessing, data augmentation techniques (flipping, translating, etc.), and tried other methods of image classification (SVM, KNN, Decision Trees, ANNs, CNNs). All the tutorials went over the same kind of logic to classify, and I modified the Cat and Dog classifier by changing one of the activation functions to sigmoid and reducing some density in layers, which improved accuracy by around 10%, bringing it to 97%.
+
+7/23/21:
+I learned about overfitting and regularization. With the Twitter dataset, I tried three different methods to reduce effects of overfitting -- reducing network capacity, L2 regularization, and adding dropout layers. The dropout layers were the most effective method individually to improving accuracy, in this model. I went on my own to combine the three strategies, however, and overall there was marginal improvement than from just one method on its own. 
+
+Ethical Reflection: An overfit model can be detrimental to society if it memorizes a dataset in which, for example, a certain race tends to be less eligible for a job. An ML hiring algorithm may then simply output that every person of that color would be ineligible, which would not be fair. In fact, those people in the training data could have other reasons for being ineligible, but an overfit model may become lazy and just treat the race unfairly when implemented in real life, as it did not extract relevant features and generalize properly. 
+
+7/26/21:
